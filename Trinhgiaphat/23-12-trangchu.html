@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ẩm Thực HCM</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(120deg, #ff9800, #e53935);
+            color: white;
+            padding: 25px 40px;
+            text-align: left;
+        }
+       .logo-img {
+        width: 100px;
+       height: 100px;
+       border-radius: 50%;
+        background: white;
+       }
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        .logo-icon {
+            width: 75px;
+            height: 75px;
+            background: white;
+            color: #e53935;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 42px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+
+        .logo-text span {
+            color: #fff3cd;
+        }
+
+        .header p {
+            margin: 8px 0 0 90px;
+            font-size: 16px;
+        }
+
+        /* MENU */
+        .navbar {
+            background: #252525;
+        }
+
+        .navbar .nav-link,
+        .navbar .navbar-brand {
+            color: white;
+        }
+
+        .navbar .nav-link:hover {
+            color: #ff9800;
+        }
+
+        .navbar form input:focus {
+            background-color: #252525;
+            color: white;
+            box-shadow: none;
+            border-color: #ff9800;
+        }
+
+        .navbar form button {
+            background-color: black;
+            color: white;
+            border: 1px solid white;
+        }
+
+        .navbar form button:hover {
+            background-color: #ff9800;
+            color: white;
+        }
+
+        /* MÓN ĂN */
+        .food-card img {
+            height: 220px;
+        }
+
+        .food-card:hover
+        {
+            transform: translateY(-5px);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #252525;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+#carouselExample .carousel-item img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+
+@media (max-width: 576px) 
+{
+    #carouselExample .carousel-item img {
+        height: 220px;
+    }
+}
+    </style>
+</head>
+
+<body>
+<!-- HEADER -->
+<header class="header">
+
+    <div class="logo">
+        <img src="../23-12/logo.png"
+             class="logo-img"
+             alt="Logo Ẩm Thực HCM">
+        <div class="logo-text">
+            ẨM THỰC <span>HCM</span>
+        </div>
+    </div>
+    <p>Khám phá hương vị ẩm thực Sài Gòn</p>
+
+</header>
+
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-shop"></i> Ẩm Thực HCM
+        </a>
+
+        <button class="navbar-toggler bg-light"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+               <a class="nav-link" href="anvat.html">Ăn vặt</a>
+                 </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Trang chủ</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#monan">Món ăn</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#gioithieu">Giới thiệu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#lienhe">Liên hệ</a>
+                </li>
+
+            </ul>
+
+            <form class="d-flex" role="search">
+
+                <input class="form-control me-2"
+                       type="search"
+                       placeholder="Tìm món ăn...">
+
+                <button class="btn" type="submit">
+                    Tìm kiếm
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</nav>
+
+
+<section>
+
+<div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active"> <img src="../23-12/pho-saigon.jpg"
+                 class="d-block w-100"
+                 alt="món ăn đặc sản">
+        </div>
+
+        <div class="carousel-item"><img src="../23-12/bun.jpg"
+        class="d-block w-100"
+     alt="bánh mì">
+        </div>
+
+        <div class="carousel-item"><img src="../23-12/hutieu.jpg"
+        class="d-block w-100"
+                 alt="bún mắm tôm">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+</section>
+
+<!-- DANH SÁCH MÓN ĂN -->
+<section class="container py-5" id="monan">
+
+    <h2 class="text-center fw-bold mb-4">
+        MÓN ĂN NỔI BẬT
+    </h2>
+
+    <div class="row g-4">
+    </div>
+
+    <div class="row g-4">
+
+        <!-- MÓN 1 -->
+        <div class="col-md-3">
+            <div class="card food-card shadow h-100">
+                <img src="../23-12/pho-saigon.jpg" class="card-img-top" alt="Phở Sài Gòn">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Phở Sài Gòn</h5>
+                    <p class="text-danger fw-bold">55.000 VNĐ</p>
+                    <a href="trangcon.html" class="btn btn-warning">Đặt món</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MÓN 2 -->
+        <div class="col-md-3">
+            <div class="card food-card shadow h-100">
+                <img src="../23-12/banhxeo.jpg" class="card-img-top" alt="Bánh xèo">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Bánh xèo</h5>
+                    <p class="text-danger fw-bold">20.000 VNĐ</p>
+                    <a href="banhxeo.html" class="btn btn-warning">Đặt món</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MÓN 3 -->
+        <div class="col-md-3">
+            <div class="card food-card shadow h-100">
+                <img src="../23-12/goi.jpg" class="card-img-top" alt="Gỏi cuốn">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Gỏi cuốn</h5>
+                    <p class="text-danger fw-bold">45.000 VNĐ</p>
+                     <a href="goicuon.html" class="btn btn-warning">Đặt món</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MÓN 4 -->
+        <div class="col-md-3">
+            <div class="card food-card shadow h-100">
+                <img src="../23-12/phalau.jpg" class="card-img-top" alt="Phá lấu bò">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Phá lấu bò</h5>
+                    <p class="text-danger fw-bold">30.000 VNĐ</p>
+                    <a href="phalau.html" class="btn btn-warning">Đặt món</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MÓN 5 -->
+        <div class="col-md-3">
+            <div class="card food-card shadow h-100">
+                <img src="../23-12/bmsg.jpg" class="card-img-top" alt="Bánh mì thịt">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Bánh mì thịt</h5>
+                    <p class="text-danger fw-bold">25.000 VNĐ</p>
+                    <a href="banhmi.html" class="btn btn-warning">Đặt món</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MÓN 6 -->
+        <div class="col-md-3">
+            <div class="card food-card shadow h-100">
+                <img src="../23-12/com.webp" class="card-img-top" alt="Cơm tấm">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Cơm tấm</h5>
+                    <p class="text-danger fw-bold">60.000 VNĐ</p>
+                  <a href="comtam.html" class="btn btn-warning">Đặt món</a>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- MÓN 7 -->
+        <div class="col-md-3">
+            <div class="card food-card shadow h-100">
+                <img src="../23-12/hutieu.jpg" class="card-img-top" alt="Hủ tiếu">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Hủ tiếu Nam Vang</h5>
+                    <p class="text-danger fw-bold">40.000 VNĐ</p>
+                   <a href="hutieu.html" class="btn btn-warning">Đặt món</a>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- MÓN 8 -->
+        <div class="col-md-3">
+            <div class="card food-card shadow h-100">
+                <img src="../23-12/bun.jpg" class="card-img-top" alt="Bún thịt nướng">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Bún thịt nướng</h5>
+                    <p class="text-danger fw-bold">35.000 VNĐ</p>
+                    <a href="bun.html" class="btn btn-warning">Đặt món</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    
+
+</section>
+
+<!-- GIỚI THIỆU -->
+<section class="bg-light py-5" id="gioithieu">
+    <div class="container text-center">
+        <h2 class="fw-bold">Về chúng tôi</h2>
+        <p>
+            Ẩm Thực HCM mang đến những món ăn ngon,
+            chất lượng và đậm đà hương vị của việt Nam.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="lienhe">
+    <h4>ẨM THỰC HCM</h4>
+    <p>Địa chỉ: TP. Hồ Chí Minh</p>
+    <p>Hotline: 0383861818</p>
+    <p>© 2026 Ẩm Thực HCM.thuộc quyền sở hữu của bố !</p>
+
+</footer>
+</body>
+</html>
